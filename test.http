@@ -1,0 +1,28 @@
+### Criar Tarefa
+POST http://localhost:8080/api/tarefas
+Content-Type: application/json
+
+{
+  "nome": "Implementar API REST",
+  "dataEntrega": "2025-10-15",
+  "responsavel": "João Silva"
+}
+
+### Listar Todas as Tarefas
+GET http://localhost:8080/api/tarefas
+
+### Buscar Tarefa por ID
+GET http://localhost:8080/api/tarefas/1
+
+### Atualizar Tarefa
+PUT http://localhost:8080/api/tarefas/1
+Content-Type: application/json
+
+{
+  "nome": "Tarefa Atualizada",
+  "dataEntrega": "2025-10-20",
+  "responsavel": "Maria Santos"
+}
+
+### Deletar Tarefa
+DELETE http://localhost:8080/api/tarefas/1

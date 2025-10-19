@@ -1,0 +1,35 @@
+# Arquivos compilados
+target/
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Configurações sensíveis (NÃO SUBIR SENHAS!)
+application-local.properties
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Arquivos de backup
+*.backup
+application.properties.backup
+
+# Outros
+.env
